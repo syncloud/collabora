@@ -5,12 +5,12 @@ local go = '1.25';
 local node = '22.12.0-bookworm-slim';
 local nginx = '1.30.7-alpine3.24';
 local debian = 'bookworm-slim';
-local platform = '26.08.01';
+local platform = '26.12.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-346';
 local python = '3.12-slim-bookworm';
-local distro_default = 'bookworm';
-local distros = ['bookworm', 'buster'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) =
   'syncloud/platform-' + distro + ':' + platform;
